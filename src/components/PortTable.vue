@@ -421,6 +421,7 @@ function requestTerminate(item: PortProcess) {
 
                     <n-popconfirm
                       v-else-if="confirmBeforeTerminate"
+                      :width="480"
                       positive-text="结束"
                       negative-text="取消"
                       @positive-click="requestTerminate(item)"
@@ -878,6 +879,11 @@ function requestTerminate(item: PortProcess) {
   line-height: 1.5;
 }
 
+.confirm-copy {
+  width: 100%;
+  min-width: 0;
+}
+
 .confirm-copy p,
 .docker-explanation p {
   margin: 0;
@@ -888,6 +894,9 @@ function requestTerminate(item: PortProcess) {
 
 .command-block {
   display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   max-height: 96px;
   margin-top: 10px;
   padding: 8px 10px;
@@ -901,6 +910,7 @@ function requestTerminate(item: PortProcess) {
   line-height: 1.5;
   white-space: pre-wrap;
   word-break: break-all;
+  overflow-wrap: anywhere;
 }
 
 .force-command {
